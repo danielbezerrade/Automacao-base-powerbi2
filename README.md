@@ -123,25 +123,7 @@ Base power bi atualizada!
 
 ---
 
-## ✅ Pontos Fortes
 
-* Organização de pastas automática
-* Código reutilizável
-* Tratamento de inconsistência de colunas
-* Evita duplicidade de dados
-* Atualiza apenas a aba necessária (sem quebrar o arquivo)
-
----
-
-## ⚠️ Possíveis Melhorias
-
-* Validação de arquivos (existência antes de ler)
-* Tratamento de erros (`try/except`)
-* Log estruturado (ex: logging)
-* Validação de tipos de dados
-* Agendamento automático (ex: cron ou Task Scheduler)
-
----
 
 ## ▶️ Como Executar
 
